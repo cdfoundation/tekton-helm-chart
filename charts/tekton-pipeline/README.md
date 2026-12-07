@@ -1,10 +1,10 @@
 # tekton helm chart
 
 ## Setup
-First add the Jenkins X chart repository
+First add the chart repository
 
 ```sh
-helm repo add cdf https://cdfoundation.github.io/tekton-helm-chart/
+helm repo add cdf https://jayex-io.github.io/tekton-helm-chart/
 ```
 If it already exists be sure to update the local cache
 ```

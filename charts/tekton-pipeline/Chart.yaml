@@ -4,4 +4,4 @@ name: tekton-pipeline
 version: 1.15.3
 appVersion: 1.15.3
 icon: https://avatars2.githubusercontent.com/u/47602533
-home: https://github.com/cdfoundation/tekton-helm-chart
+home: https://github.com/jayex-io/tekton-helm-chart

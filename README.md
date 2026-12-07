@@ -13,9 +13,9 @@ The following tools need to be installed locally (apart from jx):
 - [kustomize](https://kubectl.docs.kubernetes.io/installation/kustomize/)
 - [yq](https://github.com/mikefarah/yq/#install)
 
-### Jenkins X
+### JayeX
 
-If you are creating a template to be used in Jenkins X version, you can run the following command:
+To populate charts/tekton-pipeline from upstream Tekton Pipelines, you run the following command:
 
 ```bash
 make fetch
@@ -52,7 +52,7 @@ Once Helm is set up properly, you can install the chart using one of the followi
 Add the repo as follows:
 
 ```bash
-helm repo add cdf https://cdfoundation.github.io/tekton-helm-chart/
+helm repo add tekton https://jayex-io.github.io/tekton-helm-chart/
 ```
 
 you can then do
@@ -66,7 +66,7 @@ helm search repo tekton
 The chart is also available as an OCI artifact in GitHub Container Registry:
 
 ```bash
-helm install tekton-pipeline oci://ghcr.io/cdfoundation/charts/tekton-pipeline --version <version>
+helm install tekton-pipeline oci://ghcr.io/jayex-io/charts/tekton-pipeline --version <version>
 ```
 
 The chart installs resources into the `tekton-pipelines` namespace
@@ -77,4 +77,4 @@ See chart [readme](charts/tekton-pipeline/README.md) and [values.yaml](charts/te
 
 ## Repository
 
-You can view the YAML at [index.yaml](https://cdfoundation.github.io/tekton-helm-chart/index.yaml).
+You can view the YAML at [index.yaml](https://jayex-io.github.io/tekton-helm-chart/index.yaml).
